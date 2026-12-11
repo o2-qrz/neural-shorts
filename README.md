@@ -1,4 +1,4 @@
-n
+
 
 > [!IMPORTANT]
 > **PROJECT CORE MANIFESTO**
