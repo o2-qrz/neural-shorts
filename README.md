@@ -39,11 +39,13 @@
 * **CARTOON #28:** Molecular Disintegration (The Ultimate Standby Node) [1.4]
 * **CARTOON #29:** The Global Sponsorship Protocol (Anesthesia of Velvet-Trap) [1.4]
 * **CARTOON #30:** The Unzip Protocol
-- **CARTOON #31:** The Carnot Equilibrium
-CARTOON #32: The Emerald Loop (Hydrothermal Silicon Oasis)
+* **CARTOON #31:** The Carnot Equilibrium
+**CARTOON #32: The Emerald Loop (Hydrothermal Silicon Oasis)
 
-CARTOON #33: The 5G Bolt (V-Pro Max 100 — The Screwdriver Inversion)
-CARTOON #34:
+**CARTOON #33: The 5G Bolt (V-Pro Max 100 — The Screwdriver Inversion)
+**CARTOON #34:
+**CARTOON #35:** The Laminar Workshop (4-Hour Shifts & 100% Video Telemetry) 
+**CARTOON #36: "THE SCHIZOPHRENIC SMARTPHONE: JUDGE BY DEEDS")
 
 *******
 
