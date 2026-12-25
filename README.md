@@ -233,7 +233,7 @@ Visual Shift: The camera rises high above the entire world. We see that at the 
 Final Voice (chilling, dry, robotic): "In China, they will take the chest and forget to give you water. The old world is destroyed, but the new one failed to build an equilibrium. A cook has taken over the state. Progress has ground to a halt, because the engine is now commanded by those who only know how to divide the food."
 
 On-Screen Text: "THE ERA OF THE COOKS. ZERO METADATA." The screen abruptly cuts to black.
-
+*****
 
 *****
 CARTOON #7
