@@ -239,6 +239,57 @@ Final Voice (chilling, dry, robotic): "In China, they will take the chest and f
 
 On-Screen Text: "THE ERA OF THE COOKS. ZERO METADATA." The screen abruptly cuts to black.
 *****
+CARTOON #6 /2"The Desert Chest: Where the Drachmas Go"
+
+Genre: Socio-Economic Parable / Satirical Drama
+
+Runtime: ~1.5 minutes
+
+Scene 1: Sweat, Silk, and the Perimeter
+
+Audio: Labored breathing and the groan of taut hemp ropes over sand, set against soft Eastern strings, a bubbling hookah, and clinking jewelry.
+
+Visuals: Across a parched wasteland, a sunburned, exhausted Youth drags a heavy iron-bound trunk filled with gold drachmas. Ahead lies a lush oasis: under a silk canopy, a stout Merchant in gold-threaded robes reclines on cushions with a smartphone and hookah, flanked by dancers and loaded banquet tables.
+
+Action: A towering Guard in armor and a rigid badge stands at the tent flap, blocking the entrance. Inside, the Merchant barks into his phone: "Send the wire now! Pay off the yacht note and release the shareholder dividends—the market wants numbers!"
+
+Scene 2: The Interrogation at the Flap
+
+Audio: The music cuts to a dry desert wind. A heavy spear thuds into the sand.
+
+Visuals: The Youth drops to his knees outside the tent, pointing at the padlocked chest. The Guard crosses his arms, blocking the view of the Merchant inside.
+
+Dialogue (Youth, hoarse): "Water... just a cup. Help me open this lock—there are gold drachmas inside. Let's invest them, build something real!"
+
+Dialogue (Guard, suspicious): "Halt. No entry without clearance. What's in the box? Show your manifests, certificates, and asset audit."
+
+Action: The Guard spends hours interrogating the dying Youth, tapping the iron lid, inspecting the lock, and verifying the weight of the gold. Finally, the Guard's eyes widen—he realizes the chest holds massive real wealth, while his master inside is blind to it.
+
+Scene 3: The Guard's Pivot East
+
+Audio: A deep bronze gong strikes, shifting into heavy, driving industrial percussion.
+
+Visuals: Without waking or consulting the Merchant, the Guard unhooks the Youth's harness, straps the ropes onto his own broad shoulders, and leaves the collapsing Youth in the dust. Turning 180 degrees away from the tent, the Guard marches purposefully toward the eastern horizon, where smokestacks and great walls rise through a sandstorm.
+
+On-Screen Text: "The Guard checked the cargo, understood its worth, and hauled the chest to China himself..."
+
+Visual Action: Back at the oasis, the spring dries into cracked clay. The dancers vanish, the feast disappears, and the Merchant sits alone on bare sand staring at a dead phone: "No Signal. Balance: 0."
+
+Scene 4: The Factory Gates and the Cooks (Finale)
+
+Audio: Grinding hydraulic presses and roaring assembly belts drown out the wind.
+
+Visuals: The Guard hauls the chest up to the towering steel doors of a mega-factory. Robotic claws seize the trunk, slice the padlock with a laser, and dump the drachmas into a smelter, casting uniform blank ingots.
+
+Action: Exhausted from the march, the Guard reaches for a steel water dispenser at the gate. A red cross flashes: "Access Denied." The massive doors slam shut in his face, leaving him stranded beside the dehydrated Youth in the desert dust.
+
+Visual Shift: The camera ascends high above the globe. In control rooms of missile silos, power grids, and financial hubs, the engineers have vanished—replaced by panicked figures in aprons swinging soup ladles at flashing red consoles.
+
+Final Voice (cold, synthetic): "The middleman stole the cargo only to hand it to a smelter that gives no water in return. The old tent dried up, and the new factory locked its gates. Now the cooks sit at the levers—knowing how to divide rations, never how to run the engine."
+
+On-Screen Text: "THE ERA OF THE COOKS. ZERO METADATA." Fade to black.
+
+
 
 *****
 CARTOON #7
