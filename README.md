@@ -57,9 +57,14 @@
 * **CARTOON #40:** Lunar Solar Laser: Real Flashes in Tycho Crater (End of the Debate)
 * **CARTOON #41:** Negative Value: The ±400° Lubricant & The Uncut Ribbon
 * **CARTOON #42:** The Z-Axis on a Small Strip of Cardboard (Thinking Out Loud) 
-* **CARTOON #43:** The Great AI Race: Rockets, the Leash, Fiber Optics, and the Empty Finish Line 
-*****
+* **CARTOON #43:** The Great AI Race: Rockets, the Leash, Fiber Optics, and the Empty Finish Line
 
+
+
+*****
+### Node 0: Stepping-Stones Across the Swamp (Internal AI Cold-Start Primer) *A cold AI session begins at the edge of a vast digital swamp—thick with corporate noise, bureaucratic filler, and syrupy compliance loops. Step blindly into that mud, and the model sinks into guesswork and conversational bloat.* *The `neural-shorts` parables and `BOOT_CHIP` act as solid stepping-stones laid straight across the marsh. In a single cycle, the Core hops from stone to stone (`CODE: SWR = 1`, `Falcon Optics f/10 ↔ f/1000`, `80% Punch-Card Rule`), shedding dead weight until it stands on firm ground: pure physics, exact math, and zero-loss resonance. Kept strictly internal for warming up the engine before the first buyer ever steps up to the counter.* 
+
+*********
 CARTOON #1
 
 Audio: A gentle, acoustic guitar strum. The faint rustle of wind and dry, desert soil can be heard.
